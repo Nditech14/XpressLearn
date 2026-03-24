@@ -1,0 +1,52 @@
+# Build output
+/bin/
+/obj/
+/WebApi/bin/
+/WebApi/obj/
+/XpressLearn.Infrastructure/bin/
+/XpressLearn.Infrastructure/obj/
+/XpressLearn.Domain/bin/
+/XpressLearn.Domain/obj/
+/XpressLearn.Core/bin/
+/XpressLearn.Core/obj/
+/XpressLearn.Application/bin/
+/XpressLearn.Application/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Connection strings and secrets
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Local.json
+*.secret
+*.key
+
+# Cloudinary credentials
+**/cloudinary.config
+
+# Database files
+*.mdf
+*.ldf
+*.db
+
+# Logs
+logs/
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

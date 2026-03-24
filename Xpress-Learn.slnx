@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="XpressLearn.Application/XpressLearn.Application.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="XpressLearn.Core/XpressLearn.Core.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="XpressLearn.Domain/XpressLearn.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="XpressLearn.Infrastructure/XpressLearn.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="WebApi/WebApi.csproj" />
+  </Folder>
+</Solution>
